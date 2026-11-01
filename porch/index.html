@@ -1,66 +1,99 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/porch/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Porch — the porch light for your friend group. Presence, not chat. A privacy-first, end-to-end-encrypted way to say 'I'm around'. This web build is a preview: keys live in browser storage, weaker than the Android app.">
-  <meta name="theme-color" content="#B4762A">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Porch">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Porch</title>
-  <link rel="manifest" href="manifest.json">
-  <script>/* keep local data across sessions (resist eviction on installed PWAs) */if(navigator.storage&&navigator.storage.persist){try{navigator.storage.persist();}catch(e){}}</script>
-  <style>
-#oh-boot{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#F5EFE6;z-index:99999;transition:opacity .35s ease}
-#oh-boot .s{width:42px;height:42px;border:3px solid #EBE1D2;border-top-color:#B4762A;border-radius:50%;animation:ohspin .8s linear infinite}
-@keyframes ohspin{to{transform:rotate(360deg)}}
-@media(prefers-color-scheme:dark){#oh-boot{background:#1C1408}#oh-boot .s{border-color:#35291A;border-top-color:#C9923C}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Porch</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root {
+  --bg: #FBF8F4;
+  --card: #FFFFFF;
+  --text: #2A1A0D;
+  --muted: #6E5F4C;
+  --border: #EAE1D4;
+  --accent: #A85040;
+  --accent-hover: #8B3E2F;
+  --on-accent: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C1007;
+    --card: #2A1A0D;
+    --text: #F5EFE6;
+    --muted: #C7B9A0;
+    --border: #5A3A28;
+    --accent: #D9A99E;
+    --accent-hover: #EDCDC5;
+    --on-accent: #1C1007;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1C1007;
+  --card: #2A1A0D;
+  --text: #F5EFE6;
+  --muted: #C7B9A0;
+  --border: #5A3A28;
+  --accent: #D9A99E;
+  --accent-hover: #EDCDC5;
+  --on-accent: #1C1007;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+main {
+  width: 100%;
+  max-width: 32rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px 24px;
+}
+h1 {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin: 0 0 16px;
+}
+p { margin: 0 0 16px; }
+.muted { color: var(--muted); font-size: 0.95rem; }
+.button {
+  display: inline-block;
+  margin: 8px 0 24px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover, .button:focus-visible { background: var(--accent-hover); }
+a { color: var(--accent); }
 </style>
-  <script>
-(function(){
-  // Self-heal stale PWA caches: when a new service worker takes over after a
-  // redeploy, reload once so a returning visitor never sees a blank stale shell.
-  if('serviceWorker' in navigator){var done=false;
-    navigator.serviceWorker.addEventListener('controllerchange',function(){if(done)return;done=true;location.reload();});
-    navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.update();});}).catch(function(){});}
-  // Remove the boot spinner once Flutter has painted (or after a hard timeout).
-  var iv=setInterval(function(){
-    if(document.querySelector('flt-glass-pane,flutter-view,flt-scene-host')){
-      clearInterval(iv);var b=document.getElementById('oh-boot');
-      if(b){b.style.opacity='0';setTimeout(function(){if(b.parentNode)b.parentNode.removeChild(b);},400);}
-    }},150);
-  setTimeout(function(){var b=document.getElementById('oh-boot');if(b&&b.parentNode)b.parentNode.removeChild(b);},25000);
-})();
-</script>
-  <!-- sodium sumo (libsodium.js) — injected by `dart run sodium_libs:update_web
-       --sumo`; required for SodiumSumoInit.init() at runtime. Keep on redeploy. -->
-  <script type="text/javascript" src="sodium.js" async="true"></script>
 </head>
 <body>
-<div id="oh-boot"><div class="s"></div></div>
-  <script src="flutter_bootstrap.js" async></script>
+<main>
+  <h1>Porch on the web is off for now</h1>
+  <p>Porch’s web version is switched off until Porch has its own web site name. It comes back then.</p>
+  <p>Anything you saved in Porch on this browser is still there. Nothing was deleted.</p>
+  <p>For now, you can use Porch on an Android phone.</p>
+  <a class="button" href="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/porch-preview/Porch.apk">Download Porch for Android</a>
+  <p class="muted">Porch is still being tested, so some things may not work yet.</p>
+  <p class="muted"><a href="/">Back to all the apps</a></p>
+</main>
+<script src="unregister.js"></script>
 </body>
 </html>

@@ -255,44 +255,113 @@ function escape(s) {
 }
 
 // ── A tiny built-in sample (so the page is explorable with no file) ─────────
+// BEGIN GENERATED SAMPLE: made-up data, written by tools/fixture-gen. Do not edit by hand.
 const SAMPLE = {
-  journal: `2026-01-02 * Employer Payroll
-    assets:checking          $4200.00
-    income:salary           -$4200.00
+  journal: `2026-01-01 * Sample Employer Payroll
+    assets:checking:example-bank          $4400.00
+    income:salary                        -$4400.00
 
-2026-01-06 ! Trader Joe's
-    expenses:food:groceries    $148.20
-    liabilities:credit:visa   -$148.20
+2026-01-03 * Sample Rentals
+    expenses:housing:rent                 $1450.00
+    assets:checking:example-bank         -$1450.00
 
-2026-01-09 * Rent
-    expenses:housing:rent    $1650.00
-    assets:checking         -$1650.00
+2026-01-05 ! Corner Grocery
+    expenses:food:groceries                 $80.00
+    liabilities:credit:sample-card         -$80.00
 
-2026-01-15 * Tithing
-    expenses:giving:tithing   $420.00
-    assets:checking          -$420.00
+2026-01-08 * Sample Power Co
+    expenses:utilities:power               $105.00
+    assets:checking:example-bank          -$105.00
 
-2026-02-02 * Employer Payroll
-    assets:checking          $4200.00
-    income:salary           -$4200.00
+2026-01-11 ! Fuelco Station
+    expenses:transport:fuel                 $40.00
+    liabilities:credit:sample-card         -$40.00
 
-2026-02-08 ! Shell Gas
-    expenses:transport:fuel     $61.40
-    liabilities:credit:visa    -$61.40
+2026-01-15 * Sample Congregation
+    expenses:giving:tithing                $440.00
+    assets:checking:example-bank          -$440.00
 
-2026-02-11 * Rent
-    expenses:housing:rent    $1650.00
-    assets:checking         -$1650.00
+2026-01-19 ! Green Market
+    expenses:food:groceries                $100.00
+    liabilities:credit:sample-card        -$100.00
 
-2026-02-19 ! Costco
-    expenses:food:groceries    $214.77
-    liabilities:credit:visa   -$214.77
+2026-01-25 * Sample Card Payment
+    liabilities:credit:sample-card         $200.00
+    assets:checking:example-bank          -$200.00
+
+2026-02-01 * Sample Employer Payroll
+    assets:checking:example-bank          $4400.00
+    income:salary                        -$4400.00
+
+2026-02-03 * Sample Rentals
+    expenses:housing:rent                 $1450.00
+    assets:checking:example-bank         -$1450.00
+
+2026-02-05 ! Corner Grocery
+    expenses:food:groceries                $160.00
+    liabilities:credit:sample-card        -$160.00
+
+2026-02-08 * Sample Power Co
+    expenses:utilities:power                $80.00
+    assets:checking:example-bank           -$80.00
+
+2026-02-11 ! Fuelco Station
+    expenses:transport:fuel                 $65.00
+    liabilities:credit:sample-card         -$65.00
+
+2026-02-15 * Sample Congregation
+    expenses:giving:tithing                $440.00
+    assets:checking:example-bank          -$440.00
+
+2026-02-19 ! Green Market
+    expenses:food:groceries                 $70.00
+    liabilities:credit:sample-card         -$70.00
+
+2026-02-22 ! Sample Toy Shop
+    expenses:kids:toys                      $35.00
+    liabilities:credit:sample-card         -$35.00
+
+2026-02-25 * Sample Card Payment
+    liabilities:credit:sample-card         $400.00
+    assets:checking:example-bank          -$400.00
+
+2026-03-01 * Sample Employer Payroll
+    assets:checking:example-bank          $4400.00
+    income:salary                        -$4400.00
+
+2026-03-03 * Sample Rentals
+    expenses:housing:rent                 $1450.00
+    assets:checking:example-bank         -$1450.00
+
+2026-03-05 ! Corner Grocery
+    expenses:food:groceries                 $85.00
+    liabilities:credit:sample-card         -$85.00
+
+2026-03-08 * Sample Power Co
+    expenses:utilities:power               $110.00
+    assets:checking:example-bank          -$110.00
+
+2026-03-11 ! Fuelco Station
+    expenses:transport:fuel                 $45.00
+    liabilities:credit:sample-card         -$45.00
+
+2026-03-15 * Sample Congregation
+    expenses:giving:tithing                $440.00
+    assets:checking:example-bank          -$440.00
+
+2026-03-19 ! Green Market
+    expenses:food:groceries                 $95.00
+    liabilities:credit:sample-card         -$95.00
+
+2026-03-25 * Sample Card Payment
+    liabilities:credit:sample-card         $300.00
+    assets:checking:example-bank          -$300.00
 `,
-  accounts: `account assets:checking
+  accounts: `account assets:checking:example-bank
     ; glean-is-budgeted: true
     ; glean-is-trackable: true
 
-account liabilities:credit:visa
+account liabilities:credit:sample-card
     ; glean-is-budgeted: true
     ; glean-is-trackable: true
 `,
@@ -306,3 +375,4 @@ journal_dir = "."
 cache_path = ":memory:"
 `,
 };
+// END GENERATED SAMPLE

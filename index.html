@@ -1,60 +1,1129 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="OpenHearth builds free, private, local-first tools for households — reading, learning, and home life. No ads, no tracking, no accounts. Open by default."><title>OpenHearth — calm, local-first tools for family life</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><!-- Type is self-hosted: Fraunces and Nunito, SIL OFL 1.1 (fonts/OFL.txt).
-         No font or script comes from another company's servers. --><link rel="stylesheet" href="/fonts/fonts.css"><script>
-      (function () {
-        try {
-          var stored = localStorage.getItem('oh-theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var theme = stored || (prefersDark ? 'dark' : 'light');
-          document.documentElement.dataset.themeReady = theme;
-        } catch (_) {}
-      })();
-    </script><link rel="stylesheet" href="/_astro/index.DlA0UElO.css"><link rel="stylesheet" href="/_astro/Base.BimOetXD.css"></head> <body> <nav id="nav" aria-label="Main" data-astro-cid-wpvy4v7s> <div class="container nav-inner" data-astro-cid-wpvy4v7s> <a href="/" class="oh-logo" data-astro-cid-f7espo7c> <span class="oh-logo-icon" data-astro-cid-f7espo7c> <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-f7espo7c> <path d="M12 2C8 7 6 10 6 14a6 6 0 0012 0c0-4-2-7-6-12z" data-astro-cid-f7espo7c></path> <path d="M12 14c0-3 1.5-5 3-6-1 3-1 5 0 6" data-astro-cid-f7espo7c></path> </svg> </span> <span class="oh-logo-name" data-astro-cid-f7espo7c>OpenHearth</span> </a> <ul class="nav-links" data-astro-cid-wpvy4v7s> <li data-astro-cid-wpvy4v7s><a href="/#apps" data-astro-cid-wpvy4v7s>Apps</a></li> <li data-astro-cid-wpvy4v7s><a href="/about/" data-astro-cid-wpvy4v7s>About</a></li> <li data-astro-cid-wpvy4v7s> <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle light/dark" data-astro-cid-wpvy4v7s> <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-wpvy4v7s> <circle cx="12" cy="12" r="4" data-astro-cid-wpvy4v7s></circle> <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" data-astro-cid-wpvy4v7s></path> </svg> <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-wpvy4v7s> <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" data-astro-cid-wpvy4v7s></path> </svg> </button> </li> </ul> </div> </nav>  <main data-astro-cid-lcdefpme> <div class="container" data-astro-cid-lcdefpme><header class="hero" data-astro-cid-ge2uvauf> <svg class="mark" viewBox="0 0 512 512" aria-hidden="true" data-astro-cid-ge2uvauf> <rect width="512" height="512" rx="104" fill="#C47B6A" opacity=".14" data-astro-cid-ge2uvauf></rect> <path d="M256 96c-36 0-66 54-66 128 0 56 20 102 66 148 46-46 66-92 66-148 0-74-30-128-66-128z" fill="#C47B6A" data-astro-cid-ge2uvauf></path> <path d="M256 150c-18 0-33 37-33 83 0 35 11 64 33 91 22-27 33-56 33-91 0-46-15-83-33-83z" fill="#A85040" data-astro-cid-ge2uvauf></path> </svg> <h1 data-astro-cid-ge2uvauf>Open<span class="hearth" data-astro-cid-ge2uvauf>Hearth</span></h1> <p class="tagline" data-astro-cid-ge2uvauf>Calm, private tools for the life of a home.</p> <p class="lede" data-astro-cid-ge2uvauf>Free apps for family life. Open any of them in your browser, on a phone or a computer. What you save stays on your device unless you choose to share it. No accounts, no ads.</p> <div class="values" data-astro-cid-ge2uvauf> <span class="chip" data-astro-cid-ge2uvauf>Local-first</span> <span class="chip" data-astro-cid-ge2uvauf>No ads, no tracking</span> <span class="chip" data-astro-cid-ge2uvauf>No account needed</span> <span class="chip" data-astro-cid-ge2uvauf>Open source</span> </div> </header></div> <section class="belief" aria-label="Our belief" data-astro-cid-jvf6ibga> <div class="container" data-astro-cid-jvf6ibga> <p class="belief-statement reveal d1" data-astro-cid-jvf6ibga>
-We believe family life deserves software that feels
-<em data-astro-cid-jvf6ibga>home-cooked</em> — made with the same care as a Sunday dinner,
-      by people who think raising kids well is the work that matters most.  <span class="belief-coda" data-astro-cid-jvf6ibga>Everything we ship follows from that.</span> </p> </div> </section> <section class="whofor" aria-labelledby="whofor-heading" data-astro-cid-kerytoxf> <div class="container" data-astro-cid-kerytoxf> <div class="whofor-inner" data-astro-cid-kerytoxf> <p class="stag reveal d1" data-astro-cid-kerytoxf>Who this is for</p> <h2 class="heading reveal d2" id="whofor-heading" data-astro-cid-kerytoxf>
-Married couples. Big families.
-<em data-astro-cid-kerytoxf>Families who want to be big.</em>
-People who think children are
-<span class="underline-accent" data-astro-cid-kerytoxf>a blessing,</span>
-not a carbon footprint.
-</h2> <p class="sub reveal d3" data-astro-cid-kerytoxf>
-If that's you, you've been poorly served by consumer software for a long
-        time. Apps built for DINKs, optimized for attention, designed around the
-        assumption that a family is a liability. We think the opposite, and we
-        build accordingly.
-</p> <ul class="checklist reveal d4" role="list" data-astro-cid-kerytoxf> <li class="check-item" data-astro-cid-kerytoxf> <span class="check-icon" aria-hidden="true" data-astro-cid-kerytoxf>✓</span> <span data-astro-cid-kerytoxf>Designed for households with three, four, five kids — not one</span> </li> <li class="check-item" data-astro-cid-kerytoxf> <span class="check-icon" aria-hidden="true" data-astro-cid-kerytoxf>✓</span> <span data-astro-cid-kerytoxf>Built around marriage as the organizing unit</span> </li> <li class="check-item" data-astro-cid-kerytoxf> <span class="check-icon" aria-hidden="true" data-astro-cid-kerytoxf>✓</span> <span data-astro-cid-kerytoxf>Shipped by people who have kids and use the apps themselves</span> </li> <li class="check-item" data-astro-cid-kerytoxf> <span class="check-icon" aria-hidden="true" data-astro-cid-kerytoxf>✓</span> <span data-astro-cid-kerytoxf>Made by people who take the fertility crisis seriously</span> </li> </ul> </div> </div> </section> <section class="container apps-section" data-astro-cid-lcdefpme> <h2 class="section" id="apps" data-astro-cid-lcdefpme>The apps</h2> <div class="apps" data-astro-cid-lcdefpme> <article class="card" id="sundial" style="--c1:#D9A14E" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201024%201024'%3E%3Crect%20width%3D'1024'%20height%3D'1024'%20fill%3D'%23F5F0E8'%2F%3E%3Cpath%20d%3D'M%20212%20680%20A%20300%20300%200%200%201%20812%20680'%20stroke%3D'%23C8B89A'%20stroke-width%3D'52'%20fill%3D'none'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M%20212%20680%20A%20300%20300%200%200%201%20512%20380'%20stroke%3D'%235E9478'%20stroke-width%3D'52'%20fill%3D'none'%20stroke-linecap%3D'round'%2F%3E%3Cline%20x1%3D'164'%20y1%3D'680'%20x2%3D'860'%20y2%3D'680'%20stroke%3D'%23C8B89A'%20stroke-width%3D'10'%20stroke-linecap%3D'round'%2F%3E%3Cline%20x1%3D'512'%20y1%3D'680'%20x2%3D'512'%20y2%3D'380'%20stroke%3D'%235E9478'%20stroke-width%3D'14'%20stroke-opacity%3D'0.28'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'512'%20cy%3D'380'%20r%3D'50'%20fill%3D'%235E9478'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Outdoor time</div> <h3 data-astro-cid-g7nwi7w6>Sundial</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Time how long you spend outside, and watch the hours add up over the year.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Sundial/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Sundial/releases/latest/download/Sundial.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Sundial</summary> <p data-astro-cid-g7nwi7w6>A gentle, local-first tracker that nudges the whole family toward more time outdoors.</p> </details> </article><article class="card" id="furrow" style="--c1:#B07A2E" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23B07A2E'%20opacity%3D'.16'%2F%3E%3Cpath%20d%3D'M130%20160%20Q256%20126%20382%20160%20M130%20224%20Q256%20190%20382%20224%20M130%20352%20Q256%20318%20382%20352'%20stroke%3D'%23B07A2E'%20stroke-width%3D'40'%20stroke-linecap%3D'round'%20fill%3D'none'%2F%3E%3Cpath%20d%3D'M130%20288%20Q256%20254%20382%20288'%20stroke%3D'%236E4A19'%20stroke-width%3D'40'%20stroke-linecap%3D'round'%20fill%3D'none'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Daily habits</div> <h3 data-astro-cid-g7nwi7w6>Furrow</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Track the habits you choose, one tick a day, on a simple grid.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Furrow/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Furrow/releases/latest/download/Furrow.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Furrow</summary> <p data-astro-cid-g7nwi7w6>A calm daily grid for the habits and virtues you mean to keep — Franklin&#39;s book of days, Aristotle&#39;s “we are what we repeatedly do.” Tick, count, or time each one; a good week looks like a furrow cut clean.</p> </details> </article><article class="card" id="bulwark" style="--c1:#4E5D66" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%234E5D66'%20opacity%3D'.16'%2F%3E%3Cg%20fill%3D'%234E5D66'%3E%3Crect%20x%3D'116'%20y%3D'168'%20width%3D'104'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'228'%20y%3D'168'%20width%3D'72'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'308'%20y%3D'168'%20width%3D'88'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'116'%20y%3D'232'%20width%3D'72'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'308'%20y%3D'232'%20width%3D'88'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'116'%20y%3D'296'%20width%3D'96'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'220'%20y%3D'296'%20width%3D'80'%20height%3D'56'%20rx%3D'10'%2F%3E%3Crect%20x%3D'308'%20y%3D'296'%20width%3D'88'%20height%3D'56'%20rx%3D'10'%2F%3E%3C%2Fg%3E%3Crect%20x%3D'196'%20y%3D'232'%20width%3D'104'%20height%3D'56'%20rx%3D'10'%20fill%3D'%236E7F4F'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Health habits</div> <h3 data-astro-cid-g7nwi7w6>Bulwark</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Health habits picked for you from research, a few at a time.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Bulwark/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Bulwark/releases/latest/download/Bulwark.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Bulwark</summary> <p data-astro-cid-g7nwi7w6>Turn health knowledge into habits that hold. Adopt a few evidence-tagged changes at a time, attached to what you already do; a daily 30-second check-in, then each one settles into a wall you quietly defend. No accounts, no network, not medical advice.</p> </details> </article><article class="card" id="peckish" style="--c1:#E0AC3F" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%237A4160'%20opacity%3D'.16'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'140'%20fill%3D'none'%20stroke%3D'%237A4160'%20stroke-width%3D'30'%2F%3E%3Cpath%20d%3D'M256%20116%20A140%20140%200%201%201%20174%20369'%20stroke%3D'%23E0AC3F'%20stroke-width%3D'30'%20fill%3D'none'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'34'%20fill%3D'%236F8F52'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Family food</div> <h3 data-astro-cid-g7nwi7w6>Peckish</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Plan the week’s dinners, keep family recipes, and get the grocery list.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Peckish/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Peckish/releases/download/v0-apk/Peckish.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Peckish</summary> <p data-astro-cid-g7nwi7w6>Feed the week. Plan dinners on a row of plates, keep the family recipe box, and send the plan to an aisle-sorted grocery list. Log meals in a tap or two against a built-in offline food database — no account, no ads, works in airplane mode.</p> </details> </article><article class="card" id="weatherglass" style="--c1:#3D82C9" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%233D82C9'%20opacity%3D'.16'%2F%3E%3Cg%20stroke%3D'%2321528A'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%3E%3Cline%20x1%3D'292'%20y1%3D'208'%20x2%3D'324'%20y2%3D'208'%2F%3E%3Cline%20x1%3D'267'%20y1%3D'269'%20x2%3D'289'%20y2%3D'291'%2F%3E%3Cline%20x1%3D'206'%20y1%3D'294'%20x2%3D'206'%20y2%3D'326'%2F%3E%3Cline%20x1%3D'145'%20y1%3D'269'%20x2%3D'123'%20y2%3D'291'%2F%3E%3Cline%20x1%3D'120'%20y1%3D'208'%20x2%3D'88'%20y2%3D'208'%2F%3E%3Cline%20x1%3D'145'%20y1%3D'147'%20x2%3D'123'%20y2%3D'125'%2F%3E%3Cline%20x1%3D'206'%20y1%3D'122'%20x2%3D'206'%20y2%3D'90'%2F%3E%3Cline%20x1%3D'267'%20y1%3D'147'%20x2%3D'289'%20y2%3D'125'%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D'206'%20cy%3D'208'%20r%3D'70'%20fill%3D'%2321528A'%2F%3E%3Crect%20x%3D'196'%20y%3D'298'%20width%3D'238'%20height%3D'70'%20rx%3D'35'%20fill%3D'%233D82C9'%2F%3E%3Ccircle%20cx%3D'288'%20cy%3D'300'%20r%3D'82'%20fill%3D'%233D82C9'%2F%3E%3Ccircle%20cx%3D'286'%20cy%3D'256'%20r%3D'58'%20fill%3D'%233D82C9'%2F%3E%3Ccircle%20cx%3D'212'%20cy%3D'320'%20r%3D'56'%20fill%3D'%233D82C9'%2F%3E%3Ccircle%20cx%3D'360'%20cy%3D'308'%20r%3D'60'%20fill%3D'%233D82C9'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Weather</div> <h3 data-astro-cid-g7nwi7w6>WeatherGlass</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Today’s weather and the week ahead, with no tracking.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/WeatherGlass/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/WeatherGlass/releases/latest/download/WeatherGlass.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about WeatherGlass</summary> <p data-astro-cid-g7nwi7w6>A calm, local-first weather app for the home — the hours ahead and the week, on a screen painted from the real sky. Your location is rounded to a coarse cell before anything is sent; no account, no tracking. Read the sky, tell no one.</p> </details> </article><article class="card" id="nightglass" style="--c1:#5F74B8" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%235F74B8'%20opacity%3D'.16'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'174'%20fill%3D'none'%20stroke%3D'%235F74B8'%20stroke-width%3D'22'%2F%3E%3Cpolyline%20points%3D'150%2C300%20195%2C268%20245%2C272%20292%2C252%20322%2C208%20372%2C196%20398%2C236'%20fill%3D'none'%20stroke%3D'%2339487E'%20stroke-width%3D'18'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3Cg%20fill%3D'%2339487E'%3E%3Ccircle%20cx%3D'150'%20cy%3D'300'%20r%3D'17'%2F%3E%3Ccircle%20cx%3D'195'%20cy%3D'268'%20r%3D'13'%2F%3E%3Ccircle%20cx%3D'245'%20cy%3D'272'%20r%3D'13'%2F%3E%3Ccircle%20cx%3D'292'%20cy%3D'252'%20r%3D'14'%2F%3E%3Ccircle%20cx%3D'322'%20cy%3D'208'%20r%3D'13'%2F%3E%3Ccircle%20cx%3D'372'%20cy%3D'196'%20r%3D'13'%2F%3E%3Ccircle%20cx%3D'398'%20cy%3D'236'%20r%3D'17'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Stargazing</div> <h3 data-astro-cid-g7nwi7w6>NightGlass</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Tonight’s stars and planets from your campsite, even with no signal.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/NightGlass/" data-astro-cid-g7nwi7w6>Open web app →</a>    </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about NightGlass</summary> <p data-astro-cid-g7nwi7w6>Tonight&#39;s sky from your campsite — when true darkness falls, what the moon will do to it, which planets are out, and a star chart of the sky overhead. The whole sky is computed on your device, zero network requests, so it works with no signal at all. Red night mode spares dark-adapted eyes.</p> </details> </article><article class="card" id="parlour" style="--c1:#3E8E78" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%233E8E78'%20opacity%3D'.16'%2F%3E%3Ccircle%20cx%3D'204'%20cy%3D'300'%20r%3D'74'%20fill%3D'none'%20stroke%3D'%232F5D50'%20stroke-width%3D'30'%2F%3E%3Cg%20stroke%3D'%233E8E78'%20stroke-width%3D'34'%20stroke-linecap%3D'round'%3E%3Cline%20x1%3D'262'%20y1%3D'168'%20x2%3D'356'%20y2%3D'262'%2F%3E%3Cline%20x1%3D'356'%20y1%3D'168'%20x2%3D'262'%20y2%3D'262'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Family games</div> <h3 data-astro-cid-g7nwi7w6>Parlour</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Classic games like tic-tac-toe to pass around the family table.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Parlour/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Parlour/releases/latest/download/Parlour.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Parlour</summary> <p data-astro-cid-g7nwi7w6>A calm cupboard of pass-and-play classic games for the family table — tic-tac-toe and friends, with more on the shelf. Play the computer or hand the device around. Local-first, offline, no accounts, no ads.</p> </details> </article><article class="card" id="lilt" style="--c1:#C9A26B" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23C9A26B'%20opacity%3D'.16'%2F%3E%3Crect%20x%3D'252'%20y%3D'150'%20width%3D'24'%20height%3D'222'%20fill%3D'%238B6F47'%2F%3E%3Cpath%20d%3D'M276%20150%20C330%20168%20344%20214%20326%20264%20C332%20218%20308%20190%20276%20200%20Z'%20fill%3D'%23C9A26B'%2F%3E%3Cellipse%20cx%3D'206'%20cy%3D'356'%20rx%3D'58'%20ry%3D'46'%20transform%3D'rotate(-20%20206%20356)'%20fill%3D'%23C9A26B'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Baby names</div> <h3 data-astro-cid-g7nwi7w6>Lilt</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Two of you pick a baby name by choosing between pairs.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Lilt/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Lilt/releases/latest/download/Lilt.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Lilt</summary> <p data-astro-cid-g7nwi7w6>Find the name you both love. Rank baby names together through quick, playful head-to-head picks — local-first, no account.</p> </details> </article><article class="card" id="punctumtemporis" style="--c1:#C98A8A" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23C98A8A'%20opacity%3D'.16'%2F%3E%3Crect%20x%3D'132'%20y%3D'158'%20width%3D'248'%20height%3D'196'%20rx%3D'28'%20fill%3D'%23C98A8A'%2F%3E%3Crect%20x%3D'150'%20y%3D'170'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'196'%20y%3D'170'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'242'%20y%3D'170'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'288'%20y%3D'170'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'334'%20y%3D'170'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'150'%20y%3D'320'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'196'%20y%3D'320'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'242'%20y%3D'320'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'288'%20y%3D'320'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Crect%20x%3D'334'%20y%3D'320'%20width%3D'22'%20height%3D'22'%20rx%3D'6'%20fill%3D'%23A85F5F'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'30'%20fill%3D'%23A85F5F'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Daily montage</div> <h3 data-astro-cid-g7nwi7w6>Punctum Temporis</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Film one second every day and watch your year as a short movie.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/PunctumTemporis/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/PunctumTemporis/releases/latest/download/PunctumTemporis.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Punctum Temporis</summary> <p data-astro-cid-g7nwi7w6>A Daybook of Vignettes — daily snapshots stitched into a journal montage, one second of every day.</p> </details> </article><article class="card" id="lullaby" style="--c1:#9A8FB5" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%239A8FB5'%20opacity%3D'.16'%2F%3E%3Cpath%20d%3D'M311%20127%20A140%20140%200%201%200%20311%20385%20A132%20132%200%200%201%20311%20127%20Z'%20fill%3D'%239A8FB5'%2F%3E%3Cpath%20d%3D'M385%20120%20L394%20151%20L425%20160%20L394%20169%20L385%20200%20L376%20169%20L345%20160%20L376%20151%20Z'%20fill%3D'%236E5F90'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Baby tracker</div> <h3 data-astro-cid-g7nwi7w6>Lullaby</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Log your baby’s feeds, sleep and diapers.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Lullaby/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Lullaby/releases/latest/download/Lullaby.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Lullaby</summary> <p data-astro-cid-g7nwi7w6>A FLOSS baby tracker for exhausted parents — feeds, sleep, and diapers, all on your device.</p> </details> </article><article class="card" id="trellis" style="--c1:#C47B6A" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23C47B6A'%20opacity%3D'.16'%2F%3E%3Cg%20stroke%3D'%23C47B6A'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%3E%3Cline%20x1%3D'120'%20y1%3D'200'%20x2%3D'312'%20y2%3D'392'%2F%3E%3Cline%20x1%3D'120'%20y1%3D'120'%20x2%3D'392'%20y2%3D'392'%2F%3E%3Cline%20x1%3D'200'%20y1%3D'120'%20x2%3D'392'%20y2%3D'312'%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D'%23A85040'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%3E%3Cline%20x1%3D'120'%20y1%3D'312'%20x2%3D'312'%20y2%3D'120'%2F%3E%3Cline%20x1%3D'120'%20y1%3D'392'%20x2%3D'392'%20y2%3D'120'%2F%3E%3Cline%20x1%3D'200'%20y1%3D'392'%20x2%3D'392'%20y2%3D'200'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Read, listen, study</div> <h3 data-astro-cid-g7nwi7w6>Trellis</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Read your own books and articles, listen to podcasts, and quiz yourself to remember.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Trellis/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Trellis/releases/latest/download/Trellis.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Trellis</summary> <p data-astro-cid-g7nwi7w6>One app for the household&#39;s whole knowledge diet. Bring in books, articles, podcasts, or anything shared from another app — episodes are transcribed on your own device. Read one word at a time, or follow along on the page as it is spoken, up to 4×, in the original or translated on your device. Then study what you keep: recall on a schedule that takes the hints away as it sticks, opening each concept only once the ones underneath it hold. Feeds are plain reverse-chronological and kept as a permanent archive — the app never develops an interest in your attention. Export to Anki any time.</p> </details> </article><article class="card" id="hatch" style="--c1:#F2A93B" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23F2A93B'%2F%3E%3Cg%20stroke%3D'%233A2B25'%20stroke-linecap%3D'round'%3E%3Cg%20stroke-width%3D'30'%3E%3Cline%20x1%3D'60'%20y1%3D'322'%20x2%3D'128'%20y2%3D'390'%2F%3E%3Cline%20x1%3D'128'%20y1%3D'322'%20x2%3D'60'%20y2%3D'390'%2F%3E%3C%2Fg%3E%3Cg%20stroke-width%3D'14'%3E%3Cline%20x1%3D'232'%20y1%3D'198'%20x2%3D'214'%20y2%3D'152'%2F%3E%3Cline%20x1%3D'280'%20y1%3D'198'%20x2%3D'298'%20y2%3D'152'%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ccircle%20cx%3D'214'%20cy%3D'148'%20r%3D'16'%20fill%3D'%233A2B25'%2F%3E%3Ccircle%20cx%3D'298'%20cy%3D'148'%20r%3D'16'%20fill%3D'%233A2B25'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'254'%20r%3D'66'%20fill%3D'%23FF6F61'%2F%3E%3Ccircle%20cx%3D'234'%20cy%3D'244'%20r%3D'12'%20fill%3D'%233A2B25'%2F%3E%3Ccircle%20cx%3D'278'%20cy%3D'244'%20r%3D'12'%20fill%3D'%233A2B25'%2F%3E%3Cpath%20d%3D'M152%20268%20Q152%20402%20256%20402%20Q360%20402%20360%20268%20L334%20296%20L308%20268%20L282%20296%20L256%20268%20L230%20296%20L204%20268%20L178%20296%20Z'%20fill%3D'%23FDF1DC'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Times tables</div> <h3 data-astro-cid-g7nwi7w6>Hatch</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Children learn their times tables and hatch a critter for each one.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Hatch/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Hatch/releases/latest/download/Hatch.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Hatch</summary> <p data-astro-cid-g7nwi7w6>Times tables until they are automatic, not merely memorised. Every fact is an egg the child builds with her own hands — stack the rows, fold to double, slice a row off ten, rotate it into its slot — and answering it fast and right across enough separate days hatches it into a critter for the album. No streaks, no countdowns, no ads, no accounts; works offline.</p> </details> </article><article class="card" id="stilllife" style="--c1:#C08552" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23C08552'%20opacity%3D'.16'%2F%3E%3Crect%20x%3D'160'%20y%3D'200'%20width%3D'192'%20height%3D'172'%20rx%3D'10'%20fill%3D'%23C08552'%2F%3E%3Crect%20x%3D'170'%20y%3D'200'%20width%3D'172'%20height%3D'26'%20fill%3D'%23965B2E'%2F%3E%3Cpolygon%20points%3D'160%2C200%20256%2C200%20214%2C140%20118%2C140'%20fill%3D'%23965B2E'%2F%3E%3Cpolygon%20points%3D'256%2C200%20352%2C200%20394%2C140%20298%2C140'%20fill%3D'%23965B2E'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Home inventory</div> <h3 data-astro-cid-g7nwi7w6>StillLife</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>A list of everything in your home, for insurance or a move.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/StillLife/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/StillLife/releases/latest/download/StillLife.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about StillLife</summary> <p data-astro-cid-g7nwi7w6>Know what you own, where it is, and what it&#39;s worth — a private home inventory kept on-device. The web app does the full catalogue: rooms, containers, items, photos, and the insurance export. The Android app adds camera capture, barcode scanning, receipt reading, and LAN sync between your devices.</p> </details> </article><article class="card" id="reckon" style="--c1:#7E94A8" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%237E94A8'%20opacity%3D'.16'%2F%3E%3Crect%20x%3D'120'%20y%3D'148'%20width%3D'272'%20height%3D'26'%20rx%3D'13'%20fill%3D'%23536B82'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'148'%20r%3D'20'%20fill%3D'%23536B82'%2F%3E%3Crect%20x%3D'242'%20y%3D'174'%20width%3D'28'%20height%3D'164'%20fill%3D'%23536B82'%2F%3E%3Cpolygon%20points%3D'228%2C338%20284%2C338%20316%2C372%20196%2C372'%20fill%3D'%23536B82'%2F%3E%3Crect%20x%3D'180'%20y%3D'372'%20width%3D'152'%20height%3D'20'%20rx%3D'10'%20fill%3D'%23536B82'%2F%3E%3Cpath%20d%3D'M150%20176%20L110%20232%20A40%2018%200%200%200%20190%20232%20Z'%20fill%3D'%237E94A8'%2F%3E%3Cpath%20d%3D'M362%20176%20L322%20232%20A40%2018%200%200%200%20402%20232%20Z'%20fill%3D'%237E94A8'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Decision journal</div> <h3 data-astro-cid-g7nwi7w6>Reckon</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Write down a big decision and what you think will happen. Later, see how it went.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Reckon/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Reckon/releases/latest/download/Reckon.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Reckon</summary> <p data-astro-cid-g7nwi7w6>Think a choice through, write down what you expect, and learn from how it actually turned out. The web app is your full private journal; the Android app adds an on-device LLM that guides the forecast — no account either way.</p> </details> </article><article class="card" id="mantle" style="--c1:#A57A8C" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23A57A8C'%20opacity%3D'.16'%2F%3E%3Crect%20x%3D'150'%20y%3D'150'%20width%3D'212'%20height%3D'212'%20rx%3D'46'%20transform%3D'rotate(45%20256%20256)'%20fill%3D'%237A4F62'%2F%3E%3Crect%20x%3D'192'%20y%3D'192'%20width%3D'128'%20height%3D'128'%20rx%3D'30'%20transform%3D'rotate(45%20256%20256)'%20fill%3D'%23A57A8C'%2F%3E%3Crect%20x%3D'228'%20y%3D'228'%20width%3D'56'%20height%3D'56'%20rx%3D'15'%20transform%3D'rotate(45%20256%20256)'%20fill%3D'%237A4F62'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Shared aesthetic</div> <h3 data-astro-cid-g7nwi7w6>Mantle</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Choose between pictures of homes, rooms and clothes to find your family’s style.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/Mantle/" data-astro-cid-g7nwi7w6>Open web app →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/Mantle/releases/latest/download/Mantle.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Mantle</summary> <p data-astro-cid-g7nwi7w6>Discover your family&#39;s shared aesthetic together — privately, with no account.</p> </details> </article><article class="card" id="porch" style="--c1:#E3A94D" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%23E3A94D'%20opacity%3D'.16'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'250'%20r%3D'118'%20fill%3D'%23E3A94D'%20opacity%3D'.30'%2F%3E%3Crect%20x%3D'246'%20y%3D'96'%20width%3D'20'%20height%3D'34'%20rx%3D'9'%20fill%3D'%233B4A63'%2F%3E%3Cpath%20d%3D'M198%20150%20L314%20150%20L296%20178%20L216%20178%20Z'%20fill%3D'%233B4A63'%2F%3E%3Crect%20x%3D'214'%20y%3D'178'%20width%3D'84'%20height%3D'150'%20rx%3D'12'%20fill%3D'%233B4A63'%2F%3E%3Crect%20x%3D'234'%20y%3D'198'%20width%3D'44'%20height%3D'110'%20rx%3D'8'%20fill%3D'%23E3A94D'%2F%3E%3Cpath%20d%3D'M218%20328%20L294%20328%20L278%20356%20L234%20356%20Z'%20fill%3D'%233B4A63'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Presence · preview</div> <h3 data-astro-cid-g7nwi7w6>Porch</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>Share with close friends when you’re free to talk. Still being tested.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/porch/" data-astro-cid-g7nwi7w6>Web preview: paused →</a> <a class="btn btn-apk" href="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/porch-preview/Porch.apk" data-astro-cid-g7nwi7w6>Android app ↓</a>   </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about Porch</summary> <p data-astro-cid-g7nwi7w6>Turn the porch light on. Tap Available and the close friends already in your circle see it — no chat, no feed, no accounts. A pre-release preview for phone testing: it runs fully offline, and connecting your circle needs a small blind relay you stand up yourself. The Android app is the real one; the web preview stores keys in the browser (less private).</p> </details> </article><article class="card" id="glean" style="--c1:#5E8B86" data-astro-cid-g7nwi7w6> <div class="card-head" data-astro-cid-g7nwi7w6> <img class="card-ico" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20rx%3D'118'%20fill%3D'%235E8B86'%20opacity%3D'.16'%2F%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(-22)'%3E%3Cline%20x1%3D'0'%20y1%3D'-4'%20x2%3D'0'%20y2%3D'134'%20stroke%3D'%235E8B86'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%2F%3E%3C%2Fg%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(0)'%3E%3Cline%20x1%3D'0'%20y1%3D'-4'%20x2%3D'0'%20y2%3D'134'%20stroke%3D'%235E8B86'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%2F%3E%3C%2Fg%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(22)'%3E%3Cline%20x1%3D'0'%20y1%3D'-4'%20x2%3D'0'%20y2%3D'134'%20stroke%3D'%235E8B86'%20stroke-width%3D'26'%20stroke-linecap%3D'round'%2F%3E%3C%2Fg%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(-22)'%3E%3Cpath%20d%3D'M0%2C-174%20Q37%2C-90%200%2C-6%20Q-37%2C-90%200%2C-174%20Z'%20fill%3D'%233C615C'%2F%3E%3C%2Fg%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(0)'%3E%3Cpath%20d%3D'M0%2C-182%20Q38%2C-94%200%2C-6%20Q-38%2C-94%200%2C-182%20Z'%20fill%3D'%233C615C'%2F%3E%3C%2Fg%3E%3Cg%20transform%3D'translate(256%20256)%20rotate(22)'%3E%3Cpath%20d%3D'M0%2C-174%20Q37%2C-90%200%2C-6%20Q-37%2C-90%200%2C-174%20Z'%20fill%3D'%233C615C'%2F%3E%3C%2Fg%3E%3Crect%20x%3D'196'%20y%3D'249'%20width%3D'120'%20height%3D'30'%20rx%3D'15'%20fill%3D'%233C615C'%2F%3E%3C%2Fsvg%3E" alt="" width="52" height="52" data-astro-cid-g7nwi7w6> <div data-astro-cid-g7nwi7w6> <div class="kind" data-astro-cid-g7nwi7w6>Family finance</div> <h3 data-astro-cid-g7nwi7w6>glean</h3> </div> </div> <p class="line" data-astro-cid-g7nwi7w6>A family budget app for your computer. You can also read it in a browser.</p> <div class="actions" data-astro-cid-g7nwi7w6> <a class="btn btn-web" href="https://levitatingflyfisher.github.io/glean/" data-astro-cid-g7nwi7w6>Web viewer →</a>  <span class="desktop" data-desktop data-astro-cid-g7nwi7w6> <a class="btn btn-desktop" href="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/glean-desktop-v0/glean-x86_64.AppImage" data-win="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/glean-desktop-v0/glean-windows-setup.exe" data-mac="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/glean-desktop-v0/glean-macos.dmg" data-linux="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/download/glean-desktop-v0/glean-x86_64.AppImage" data-astro-cid-g7nwi7w6>Download for Linux ↓</a> <a class="btn btn-ghost" href="https://github.com/levitatingflyfisher/levitatingflyfisher.github.io/releases/tag/glean-desktop-v0" data-astro-cid-g7nwi7w6>All platforms</a> </span> <span class="btn btn-na" data-desktop-only hidden data-astro-cid-g7nwi7w6>Desktop app</span> </div> <details class="more" data-astro-cid-g7nwi7w6> <summary data-astro-cid-g7nwi7w6>More about glean</summary> <p data-astro-cid-g7nwi7w6>Plain-text family finance — a local-first budget and ledger on the hledger / Paisa model. A desktop app for Windows, macOS, and Linux, plus a read-only web viewer that opens a journal right in your browser — parsed on-device by glean&#39;s real engine, nothing uploaded.</p> </details> </article> </div> </section> <section class="mission" id="mission" aria-labelledby="mission-heading" data-astro-cid-sx6m5crk> <div class="m-grain" aria-hidden="true" data-astro-cid-sx6m5crk></div> <div class="container" data-astro-cid-sx6m5crk> <div class="m-header reveal" data-astro-cid-sx6m5crk> <span class="m-stag" data-astro-cid-sx6m5crk>The Mission</span> <h2 id="mission-heading" data-astro-cid-sx6m5crk>
-Built for the families doing the <em data-astro-cid-sx6m5crk>long, ordinary work</em> of raising the next generation.
-</h2> <p class="m-body" data-astro-cid-sx6m5crk>
-OpenHearth makes free, local-first software for families.
-        The apps are free. Not freemium, not trial-ware —
-        just free, the way a library book is free.
-</p> </div> <ol class="pillars" aria-label="Mission pillars" data-astro-cid-sx6m5crk> <li class="pillar reveal d1" data-astro-cid-sx6m5crk> <span class="p-num" aria-hidden="true" data-astro-cid-sx6m5crk>01</span> <div class="p-text" data-astro-cid-sx6m5crk> <h3 data-astro-cid-sx6m5crk>Designed with taste</h3> <p data-astro-cid-sx6m5crk>Software for family life should feel like it was made by someone who loves their family — warm, considered, without the churn and dark patterns of VC-backed apps. Every screen earns its place.</p> </div> </li> <li class="pillar reveal d2" data-astro-cid-sx6m5crk> <span class="p-num" aria-hidden="true" data-astro-cid-sx6m5crk>02</span> <div class="p-text" data-astro-cid-sx6m5crk> <h3 data-astro-cid-sx6m5crk>Genuinely free</h3> <p data-astro-cid-sx6m5crk>No subscription required. No feature-locked tier. No "upgrade to unlock" nags. The apps ask for nothing. Free the way a library book is free.</p> </div> </li> <li class="pillar reveal d3" data-astro-cid-sx6m5crk> <span class="p-num" aria-hidden="true" data-astro-cid-sx6m5crk>03</span> <div class="p-text" data-astro-cid-sx6m5crk> <h3 data-astro-cid-sx6m5crk>For real households</h3> <p data-astro-cid-sx6m5crk>Designed for families with three, four, five kids — not the minimalist DINK market. Built around marriage as the organizing unit, by people who use the apps in their own homes.</p> </div> </li> <li class="pillar reveal d4" data-astro-cid-sx6m5crk> <span class="p-num" aria-hidden="true" data-astro-cid-sx6m5crk>04</span> <div class="p-text" data-astro-cid-sx6m5crk> <h3 data-astro-cid-sx6m5crk>Open &amp; private</h3> <p data-astro-cid-sx6m5crk>MIT licensed and fully auditable. Your data lives on your device by default — the server is a dumb encrypted relay that stores ciphertext and nothing else. Read the code. Trust the math.</p> </div> </li> </ol> </div> </section> </main> <script>
-    // glean is a desktop app. On a computer, offer the build for this OS
-    // (with "All platforms" beside it). On a phone, say "Desktop app" in its
-    // place, as the old page did. Without this script, the Linux build and
-    // "All platforms" show.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>levitatingflyfisher.github.io - Hosted Static Sites</title>
+  <meta name="description" content="Directory of static sites, developer tools, and browser apps hosted as subfolders on levitatingflyfisher.github.io.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <script>
     (function () {
-      var isDesktop = window.matchMedia('(min-width:900px) and (pointer:fine)').matches;
-      var ua = navigator.userAgent;
-      var os = /Windows/i.test(ua) ? 'win' : /Mac/i.test(ua) ? 'mac' : 'linux';
-      var label = { win: 'Windows', mac: 'macOS', linux: 'Linux' }[os];
-      document.querySelectorAll('[data-desktop]').forEach(function (box) {
-        if (isDesktop) {
-          var link = box.querySelector('[data-' + os + ']');
-          link.href = link.dataset[os];
-          link.textContent = 'Download for ' + label + ' ↓';
+      try {
+        var saved = localStorage.getItem('lff-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #F6F3EC;
+      --surface: #FDFCF9;
+      --surface-hover: #FFFFFF;
+      --surface-muted: #EFEAE0;
+      --border: #DFD9CC;
+      --border-strong: #C3BBAE;
+      --ink: #1D232A;
+      --ink-secondary: #4E5863;
+      --ink-muted: #66707B;
+      --accent: #245263;
+      --accent-soft: #E5EFF2;
+      --accent-border: #B5CDD5;
+      --paused-bg: #EFE9DF;
+      --paused-ink: #6D5B47;
+      --paused-border: #D9CEBE;
+      --shadow: 0 1px 2px rgba(24, 30, 36, 0.04);
+      --shadow-hover: 0 6px 18px rgba(24, 30, 36, 0.07);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --font-body: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #12161B;
+        --surface: #1A2027;
+        --surface-hover: #212932;
+        --surface-muted: #161B22;
+        --border: #2B343F;
+        --border-strong: #3E4C5B;
+        --ink: #EEF1F4;
+        --ink-secondary: #B1BCC8;
+        --ink-muted: #8B98A6;
+        --accent: #8AC6DB;
+        --accent-soft: #1B2E37;
+        --accent-border: #315261;
+        --paused-bg: #26211B;
+        --paused-ink: #DEC8AA;
+        --paused-border: #43392D;
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+        --shadow-hover: 0 8px 22px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #12161B;
+      --surface: #1A2027;
+      --surface-hover: #212932;
+      --surface-muted: #161B22;
+      --border: #2B343F;
+      --border-strong: #3E4C5B;
+      --ink: #EEF1F4;
+      --ink-secondary: #B1BCC8;
+      --ink-muted: #8B98A6;
+      --accent: #8AC6DB;
+      --accent-soft: #1B2E37;
+      --accent-border: #315261;
+      --paused-bg: #26211B;
+      --paused-ink: #DEC8AA;
+      --paused-border: #43392D;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 8px 22px rgba(0, 0, 0, 0.4);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.55;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 600;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .shell {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 18px 38px;
+      flex: 1 0 auto;
+    }
+
+    @media (min-width: 720px) {
+      .shell {
+        padding: 44px 32px 54px;
+      }
+    }
+
+    /* Header */
+    .masthead {
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .masthead-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      flex: 0 0 36px;
+      display: block;
+    }
+
+    .site-domain {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.18rem, 4.2vw, 1.85rem);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
+    }
+
+    .site-subtitle {
+      margin: 10px 0 0;
+      color: var(--ink-secondary);
+      font-size: 0.95rem;
+      max-width: 60ch;
+    }
+
+    @media (min-width: 720px) {
+      .site-subtitle {
+        margin-left: 48px;
+        margin-top: 6px;
+      }
+    }
+
+    .theme-btn {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: border-color 120ms ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .theme-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .theme-btn svg {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 17px;
+    }
+
+    @media (max-width: 520px) {
+      .theme-btn {
+        padding: 8px;
+      }
+      .theme-label-text {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    }
+
+    /* Filter Bar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      margin-top: 20px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 220px;
+      min-width: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 44px 10px 41px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      box-shadow: var(--shadow);
+      transition: border-color 120ms ease, box-shadow 120ms ease;
+    }
+
+    .search-input.has-value {
+      padding-right: 76px;
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 2px 7px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface-muted);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      line-height: 1.4;
+      pointer-events: none;
+    }
+
+    @media (max-width: 560px) {
+      .search-kbd {
+        display: none;
+      }
+      .search-input {
+        padding-right: 14px;
+      }
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      min-height: 32px;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface-muted);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .clear-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    .result-meta {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    /* Sections */
+    main {
+      margin-top: 26px;
+    }
+
+    .directory-section {
+      margin-top: 30px;
+    }
+
+    .directory-section:first-child {
+      margin-top: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .section-count {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    /* Cards */
+    .card-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .card-list--featured {
+      grid-template-columns: 1fr;
+    }
+
+    .card-list--grid {
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 560px) {
+      .card-list--grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 940px) {
+      .card-list--grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .site-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      height: 100%;
+      padding: 16px 17px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: inherit;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: border-color 120ms ease, box-shadow 120ms ease, transform 120ms ease;
+    }
+
+    .site-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-1px);
+    }
+
+    .site-card:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .site-card--featured {
+      padding: 18px 20px;
+    }
+
+    @media (min-width: 720px) {
+      .site-card--featured {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+    }
+
+    .site-card--paused {
+      background: var(--surface-muted);
+      border-style: dashed;
+    }
+
+    .site-card--paused:hover {
+      background: var(--surface);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-name {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.04rem;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .site-card--featured .card-name {
+      font-size: 1.18rem;
+    }
+
+    .card-arrow {
+      flex: 0 0 auto;
+      color: var(--ink-muted);
+      font-size: 1rem;
+      line-height: 1.25;
+      transition: transform 120ms ease, color 120ms ease;
+    }
+
+    .site-card:hover .card-arrow {
+      color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    .card-desc {
+      margin: 4px 0 0;
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+      line-height: 1.46;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .path-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.35;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--paused-bg);
+      border: 1px solid var(--paused-border);
+      color: var(--paused-ink);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .featured-body {
+      min-width: 0;
+    }
+
+    .featured-aside {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 0 0 auto;
+    }
+
+    /* Empty state */
+    .empty-state {
+      margin-top: 28px;
+      padding: 28px 20px;
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      text-align: center;
+    }
+
+    .empty-state p {
+      margin: 0 0 14px;
+      color: var(--ink-secondary);
+    }
+
+    .empty-reset {
+      min-height: 44px;
+      padding: 8px 16px;
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .empty-reset:hover {
+      border-color: var(--accent);
+    }
+
+    /* Footer */
+    .site-footer {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px 34px;
+    }
+
+    @media (min-width: 720px) {
+      .site-footer {
+        padding: 0 32px 44px;
+      }
+    }
+
+    .footer-inner {
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-inner a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-inner a:hover {
+      color: var(--ink);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-card,
+      .card-arrow,
+      .theme-btn,
+      .search-input {
+        transition: none;
+      }
+      .site-card:hover {
+        transform: none;
+      }
+      .site-card:hover .card-arrow {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Skip to site directory</a>
+
+  <div class="shell">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="#244755"/>
+            <path d="M9.5 9V22.5H22.5" fill="none" stroke="#F7F4EE" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+            <line x1="14" y1="12.5" x2="22" y2="12.5" stroke="#9AC7D6" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="14" y1="17.5" x2="19.5" y2="17.5" stroke="#F7F4EE" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <h1 class="site-domain">levitatingflyfisher.github.io</h1>
+        </div>
+
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="theme-label-text" id="theme-label">Dark</span>
+        </button>
+      </div>
+      <p class="site-subtitle">Directory of static sites, research tools, and browser apps hosted as subfolders on this domain.</p>
+    </header>
+
+    <div class="toolbar" role="search">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input
+          id="site-filter"
+          class="search-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Filter sites by name or topic..."
+          aria-label="Filter hosted static sites"
+        >
+        <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+        <button type="button" class="clear-btn" id="clear-filter" hidden>Clear</button>
+      </div>
+      <p class="result-meta" id="result-count" aria-live="polite">18 sites</p>
+    </div>
+
+    <main id="directory">
+      <section class="directory-section" data-section="dev-tools" aria-labelledby="heading-dev">
+        <div class="section-head">
+          <h2 class="section-title" id="heading-dev">Developer Tools &amp; Research</h2>
+          <span class="section-count" data-section-count>1 site</span>
+        </div>
+        <ul class="card-list card-list--featured">
+          <li class="card-item" data-search="opendaisugi /opendaisugi/ developer tools research runtime assurance z3 warden coppice multiplexer sprig harness willow rooms dual-skin canopy">
+            <a class="site-card site-card--featured" href="/openDaisugi/">
+              <div class="featured-body">
+                <h3 class="card-name">openDaisugi</h3>
+                <p class="card-desc">Runtime assurance, Z3 Warden, Coppice multiplexer, Sprig harness, Willow rooms, and dual-skin Canopy</p>
+              </div>
+              <div class="featured-aside">
+                <span class="path-pill">/openDaisugi/</span>
+                <span class="card-arrow" aria-hidden="true">&#8594;</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory-section" data-section="finance" aria-labelledby="heading-finance">
+        <div class="section-head">
+          <h2 class="section-title" id="heading-finance">Finance Viewer</h2>
+          <span class="section-count" data-section-count>1 site</span>
+        </div>
+        <ul class="card-list card-list--featured">
+          <li class="card-item" data-search="glean /glean/ finance viewer client-side hledger journal wasm browser budget accounting">
+            <a class="site-card site-card--featured" href="/glean/">
+              <div class="featured-body">
+                <h3 class="card-name">Glean</h3>
+                <p class="card-desc">Client-side hledger journal viewer (runs locally in browser)</p>
+              </div>
+              <div class="featured-aside">
+                <span class="path-pill">/glean/</span>
+                <span class="card-arrow" aria-hidden="true">&#8594;</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="directory-section" data-section="household-pwas" aria-labelledby="heading-pwas">
+        <div class="section-head">
+          <h2 class="section-title" id="heading-pwas">Hosted Household Web Apps (PWAs)</h2>
+          <span class="section-count" data-section-count>16 sites</span>
+        </div>
+        <ul class="card-list card-list--grid">
+          <li class="card-item" data-search="bulwark /bulwark/ pwa household web app health habits">
+            <a class="site-card" href="/Bulwark/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Bulwark</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Health habits</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Bulwark/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="furrow /furrow/ pwa household web app daily habits">
+            <a class="site-card" href="/Furrow/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Furrow</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Daily habits</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Furrow/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="hatch /hatch/ pwa household web app times tables math multiplication">
+            <a class="site-card" href="/Hatch/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Hatch</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Times tables</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Hatch/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="lilt /lilt/ pwa household web app baby names">
+            <a class="site-card" href="/Lilt/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Lilt</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Baby names</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Lilt/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="lullaby /lullaby/ pwa household web app baby tracker sleep feeding">
+            <a class="site-card" href="/Lullaby/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Lullaby</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Baby tracker</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Lullaby/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="mantle /mantle/ pwa household web app shared aesthetic">
+            <a class="site-card" href="/Mantle/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Mantle</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Shared aesthetic</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Mantle/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="nightglass /nightglass/ pwa household web app stargazing astronomy sky">
+            <a class="site-card" href="/NightGlass/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">NightGlass</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Stargazing</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/NightGlass/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="parlour /parlour/ pwa household web app family games">
+            <a class="site-card" href="/Parlour/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Parlour</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Family games</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Parlour/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="peckish /peckish/ pwa household web app family food recipes meals">
+            <a class="site-card" href="/Peckish/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Peckish</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Family food</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Peckish/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="punctumtemporis /punctumtemporis/ pwa household web app daily montage video">
+            <a class="site-card" href="/PunctumTemporis/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">PunctumTemporis</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Daily montage</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/PunctumTemporis/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="reckon /reckon/ pwa household web app decision journal">
+            <a class="site-card" href="/Reckon/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Reckon</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Decision journal</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Reckon/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="stilllife /stilllife/ pwa household web app home inventory">
+            <a class="site-card" href="/StillLife/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">StillLife</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Home inventory</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/StillLife/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="sundial /sundial/ pwa household web app outdoor time">
+            <a class="site-card" href="/Sundial/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Sundial</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Outdoor time</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Sundial/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="trellis /trellis/ pwa household web app read listen study curriculum">
+            <a class="site-card" href="/Trellis/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Trellis</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Read, listen, study</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/Trellis/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="weatherglass /weatherglass/ pwa household web app weather forecast">
+            <a class="site-card" href="/WeatherGlass/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">WeatherGlass</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Weather</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/WeatherGlass/</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="card-item" data-search="porch /porch/ pwa household web app presence preview paused">
+            <a class="site-card site-card--paused" href="/porch/">
+              <div>
+                <div class="card-top">
+                  <h3 class="card-name">Porch</h3>
+                  <span class="card-arrow" aria-hidden="true">&#8594;</span>
+                </div>
+                <p class="card-desc">Presence</p>
+              </div>
+              <div class="card-meta">
+                <span class="path-pill">/porch/</span>
+                <span class="status-pill">Preview paused</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <p id="empty-message">No hosted sites match your filter.</p>
+        <button type="button" class="empty-reset" id="empty-reset">Show all sites</button>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        Static project sites hosted on GitHub Pages &middot;
+        <a href="https://github.com/levitatingflyfisher">github.com/levitatingflyfisher</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var themeToggle = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-label');
+      var iconSun = document.getElementById('theme-icon-sun');
+      var iconMoon = document.getElementById('theme-icon-moon');
+      var mediaQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+      function currentTheme() {
+        var attr = root.getAttribute('data-theme');
+        if (attr === 'light' || attr === 'dark') {
+          return attr;
+        }
+        return mediaQuery && mediaQuery.matches ? 'dark' : 'light';
+      }
+
+      function renderThemeButton() {
+        var mode = currentTheme();
+        var next = mode === 'dark' ? 'light' : 'dark';
+        themeLabel.textContent = mode === 'dark' ? 'Light' : 'Dark';
+        themeToggle.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+        themeToggle.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+        iconSun.toggleAttribute('hidden', mode !== 'dark');
+        iconMoon.toggleAttribute('hidden', mode === 'dark');
+      }
+
+      themeToggle.addEventListener('click', function () {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('lff-theme', next);
+        } catch (e) {}
+        renderThemeButton();
+      });
+
+      if (mediaQuery && mediaQuery.addEventListener) {
+        mediaQuery.addEventListener('change', renderThemeButton);
+      }
+      renderThemeButton();
+
+      var filterInput = document.getElementById('site-filter');
+      var clearBtn = document.getElementById('clear-filter');
+      var searchKbd = document.getElementById('search-kbd');
+      var resultCount = document.getElementById('result-count');
+      var emptyState = document.getElementById('empty-state');
+      var emptyMessage = document.getElementById('empty-message');
+      var emptyReset = document.getElementById('empty-reset');
+      var sections = Array.prototype.slice.call(document.querySelectorAll('.directory-section'));
+      var items = Array.prototype.slice.call(document.querySelectorAll('.card-item'));
+      var totalCount = items.length;
+
+      function applyFilter() {
+        var raw = filterInput.value.trim();
+        var query = raw.toLowerCase();
+        var terms = query ? query.split(/\s+/) : [];
+        var visibleTotal = 0;
+
+        sections.forEach(function (section) {
+          var sectionItems = Array.prototype.slice.call(section.querySelectorAll('.card-item'));
+          var sectionVisible = 0;
+
+          sectionItems.forEach(function (item) {
+            var haystack = (item.getAttribute('data-search') || '').toLowerCase();
+            var match = terms.every(function (term) {
+              return haystack.indexOf(term) !== -1;
+            });
+            item.hidden = !match;
+            if (match) {
+              sectionVisible += 1;
+              visibleTotal += 1;
+            }
+          });
+
+          section.hidden = sectionVisible === 0;
+          var badge = section.querySelector('[data-section-count]');
+          if (badge) {
+            badge.textContent = sectionVisible + (sectionVisible === 1 ? ' site' : ' sites');
+          }
+        });
+
+        var hasQuery = raw.length > 0;
+        clearBtn.hidden = !hasQuery;
+        searchKbd.hidden = hasQuery;
+        filterInput.classList.toggle('has-value', hasQuery);
+
+        if (!hasQuery) {
+          resultCount.textContent = totalCount + ' sites';
         } else {
-          box.hidden = true;
-          var na = box.parentElement.querySelector('[data-desktop-only]');
-          if (na) na.hidden = false;
+          resultCount.textContent = visibleTotal + ' of ' + totalCount + ' sites';
+        }
+
+        emptyState.hidden = visibleTotal > 0;
+        if (visibleTotal === 0) {
+          emptyMessage.textContent = 'No hosted sites match "' + raw + '".';
+        }
+      }
+
+      function resetFilter() {
+        filterInput.value = '';
+        applyFilter();
+        filterInput.focus();
+      }
+
+      filterInput.addEventListener('input', applyFilter);
+      clearBtn.addEventListener('click', resetFilter);
+      emptyReset.addEventListener('click', resetFilter);
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === '/' && document.activeElement !== filterInput && !event.metaKey && !event.ctrlKey && !event.altKey) {
+          var tag = document.activeElement ? document.activeElement.tagName : '';
+          if (tag !== 'INPUT' && tag !== 'TEXTAREA') {
+            event.preventDefault();
+            filterInput.focus();
+          }
+        } else if (event.key === 'Escape' && document.activeElement === filterInput && filterInput.value) {
+          resetFilter();
         }
       });
+
+      applyFilter();
     })();
-  </script>  <footer data-astro-cid-jo6i4kqk> <div class="container" data-astro-cid-jo6i4kqk> <p class="f-blurb" data-astro-cid-jo6i4kqk>
-Beautifully-made free apps for families.
-      We are firmly opposed to gay marriage.
-</p> <p data-astro-cid-jo6i4kqk>OpenHearth is free and open. Built in the open on
-<a href="https://github.com/levitatingflyfisher" target="_blank" rel="noopener" data-astro-cid-jo6i4kqk>GitHub</a>.</p> <p class="note" data-astro-cid-jo6i4kqk>Each app is a Progressive Web App — open it in your phone's browser and choose
-      “Install” / “Add to Home screen” to keep it offline. Android users can also sideload the APK.</p> <nav class="links" aria-label="Site" data-astro-cid-jo6i4kqk> <a href="/" data-astro-cid-jo6i4kqk>Apps</a> <a href="/about/" data-astro-cid-jo6i4kqk>About</a> <a href="/privacy/" data-astro-cid-jo6i4kqk>Privacy</a> <a href="/terms/" data-astro-cid-jo6i4kqk>Terms</a> </nav> </div> </footer> <script>
-      document.body.dataset.theme = document.documentElement.dataset.themeReady || 'light';
-    </script><script type="module">var e=document.getElementById(`nav`);e&&window.addEventListener(`scroll`,()=>e.classList.toggle(`scrolled`,scrollY>20),{passive:!0});var t=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add(`on`),t.unobserve(e.target))})},{threshold:.1,rootMargin:`0px 0px -32px 0px`});document.querySelectorAll(`.reveal`).forEach(e=>t.observe(e));var n=document.getElementById(`theme-toggle`);n&&n.addEventListener(`click`,()=>{let e=document.body.dataset.theme===`dark`?`light`:`dark`;document.body.dataset.theme=e;try{localStorage.setItem(`oh-theme`,e)}catch{}});</script> </body> </html>
+  </script>
+</body>
+</html>
